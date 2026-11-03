@@ -26,7 +26,7 @@ async function send(message) {
   try {
     const result = await transport.sendMail({
       ...message,
-      from: process.env.APPLICATION_FROM_EMAIL || 'WPVFD Applications <operations@wpvfd.net>',
+      from: process.env.APPLICATION_FROM_EMAIL || 'WPVFD Website <operations@wpvfd.net>',
       attachments: (message.attachments || []).map(file => ({ ...file, encoding: 'base64' }))
     });
     const recipients = Array.isArray(message.to) ? message.to : [message.to];

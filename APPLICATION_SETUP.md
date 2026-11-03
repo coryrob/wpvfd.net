@@ -25,7 +25,7 @@ configured. The server defaults match the supplied SMTP settings:
 - Port: `587`
 - Encryption: required STARTTLS, with TLS certificate verification
 - SMTP authentication username: `operations@wpvfd.net`
-- Sender: `WPVFD Applications <operations@wpvfd.net>`
+- Sender: `WPVFD Website <operations@wpvfd.net>`
 - Recipient: `officers@wpvfd.net`
 
 1. Confirm that `operations@wpvfd.net` is an enabled SMTP user in SMTP2GO and that
@@ -43,7 +43,7 @@ configured. The server defaults match the supplied SMTP settings:
    | `SMTP_HOST` | Optional; defaults to `mail.smtp2go.com` |
    | `SMTP_PORT` | Optional; defaults to `587` (STARTTLS) |
    | `SMTP_USERNAME` | Optional; defaults to `operations@wpvfd.net` |
-   | `APPLICATION_FROM_EMAIL` | Optional; defaults to `WPVFD Applications <operations@wpvfd.net>` |
+   | `APPLICATION_FROM_EMAIL` | Optional; defaults to `WPVFD Website <operations@wpvfd.net>` |
    | `TURNSTILE_SITE_KEY` | Public widget site key |
    | `TURNSTILE_SECRET_KEY` | Private widget secret key |
 

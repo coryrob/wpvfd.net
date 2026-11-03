@@ -133,7 +133,7 @@ test('provider acceptance returns success; completed PDF and license go only to 
   const email = calls[1].message;
   assert.deepEqual(email.to, ['officers@wpvfd.net']);
   assert.equal(email.replyTo, 'applicant@example.com');
-  assert.equal(email.from, 'WPVFD Applications <operations@wpvfd.net>');
+  assert.equal(email.from, 'WPVFD Website <operations@wpvfd.net>');
   assert.equal(email.attachments[0].encoding, 'base64');
   assert.equal(email.attachments.length, 2);
   assert.equal(email.attachments[0].filename, 'WPVFD-completed-application.pdf');
