@@ -9,7 +9,7 @@ window.membershipData = [
   { name: "Ray Thomason", rank: "Captain (Training / Certification Coordinator)", photo: "images/members/ray-thomason.webp" },
   { name: "Jeff Caldwell", rank: "Lieutenant / EMT-P", photo: "images/members/jeff-caldwell.webp" },
   { name: "Wesley Dennehy", rank: "Lieutenant / EMT-B", photo: "images/members/wesley-dennehy.webp" },
-  { name: "Leah Fluitt", rank: "Lieutenant / EMT-B", photo: "images/members/leah-fluitt.webp?v=2" },
+  { name: "Leah Fluitt", rank: "Lieutenant / EMT-P", photo: "images/members/leah-fluitt.webp?v=2" },
   { name: "Michael Crain", rank: "Firefighter", photo: "images/members/michael-crain.webp" },
   { name: "Austen Dearing", rank: "Firefighter", photo: "images/members/austen-dearing.webp?v=2" },
   { name: "Ty Hardy", rank: "Firefighter", photo: "images/members/ty-hardy.webp?v=2" },
