@@ -5,7 +5,7 @@
 window.membershipData = [
   { name: "Ed Leipply", rank: "Chief", photo: "images/members/ed-leipply.webp" },
   { name: "Josh Crain", rank: "Assistant Chief", photo: "images/members/josh-crain.webp" },
-  { name: "Dylan Dearing", rank: "Captain (Operations)", photo: "images/members/dylan-dearing.webp" },
+  { name: "Dylan Dearing", rank: "Captain (Operations)", photo: "images/members/dylan-dearing.webp?v=2" },
   { name: "Ray Thomason", rank: "Captain (Training / Certification Coordinator)", photo: "images/members/ray-thomason.webp" },
   { name: "Jeff Caldwell", rank: "Lieutenant / EMT-P", photo: "images/members/jeff-caldwell.webp" },
   { name: "Wesley Dennehy", rank: "Lieutenant / EMT-B", photo: "images/members/wesley-dennehy.webp" },
