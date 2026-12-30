@@ -16,6 +16,15 @@
 
   async function checkStatus() {
     if (checking) return;
+    // If Commissioners Court lifts the ban early, update the end time here.
+    const now = Date.now();
+    if (now >= Date.parse("2026-12-30T00:00:00-06:00") &&
+        now < Date.parse("2027-03-30T00:00:00-05:00")) {
+      card.dataset.status = "active";
+      heading.textContent = "Burn ban in effect";
+      detail.textContent = "WPFD reports that the Van Zandt County burn ban took effect December 30, 2026, for 90 days unless the Van Zandt County Commissioners Court lifts it sooner.";
+      return;
+    }
     checking = true;
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 10000);
