@@ -22,7 +22,7 @@
         now < Date.parse("2027-03-30T00:00:00-05:00")) {
       card.dataset.status = "active";
       heading.textContent = "Burn ban in effect";
-      detail.textContent = "WPFD reports that the Van Zandt County burn ban took effect December 30, 2026, for 90 days unless the Van Zandt County Commissioners Court lifts it sooner.";
+      detail.textContent = "Effective December 30, 2026, outdoor burning is banned for 90 days or until further consideration by the Van Zandt County Commissioners Court.";
       return;
     }
     checking = true;
